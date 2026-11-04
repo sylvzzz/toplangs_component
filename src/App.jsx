@@ -96,7 +96,7 @@ export default function App() {
         </a>
         <span className="mx-1.5">·</span>
         <a
-          href="https://diogo-lb-silva.vercel.app"
+          href="https://sylvzzz.dev"
           target="_blank"
           rel="noreferrer"
           className="transition-colors duration-200 hover:text-ink"
